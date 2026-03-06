@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #4a148c, #7b1fa2);
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 900px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #4a148c;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  font-weight: bold;
+  color: #4a148c;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #7b1fa2;
+  transform: scale(1.05);
+}
+
+label {
+  font-weight: 600;
+  display: block;
+  margin-top: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 5px;
+  transition: 0.3s;
+}
+
+input:focus, select:focus {
+  border-color: #7b1fa2;
+  outline: none;
+  box-shadow: 0 0 5px rgba(123,31,162,0.4);
+}
+
+.opcoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+button, input[type="submit"] {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: #4a148c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+button:hover, input[type="submit"]:hover {
+  background: #7b1fa2;
+  transform: translateY(-2px);
+}
+
+.comprovante {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 15px;
+  background: #f3e5f5;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.titulo-comprovante {
+  color: #4a148c;
+  margin-bottom: 15px;
+}
+
+.box {
+  background: #f3e5f5;
+  padding: 20px;
+  border-radius: 15px;
+}
